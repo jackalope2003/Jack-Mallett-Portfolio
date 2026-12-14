@@ -1,245 +1,206 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!--
+  AI Use Disclosure:
+  Tool(s): Gemini
+  Purpose: Structured semantic HTML5 markup, Bootstrap 5.3.8 grid and responsive layout, auto-cycling GIF embeds, and separate CSS stylesheet for Project 5: Final Project.
+  Human Role: Selected the design direction, GIF embeds, font choice, resume/project document (JAcardFINAL.pdf), and verified responsiveness and GitHub Pages deployment.
+  -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jack Mallett — Portfolio</title>
 
-  <!--
-    AI Use Disclosure:
-    Parts of the layout markup, styling, and carousel script for this project
-    were developed with assistance from AI tools and reviewed/edited by Jack Mallett.
-  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Eagle+Lake&display=swap" rel="stylesheet">
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="bg-white text-dark">
 
-  <header class="site-header sticky-top">
-    <nav class="navbar navbar-expand-md site-nav" aria-label="Primary navigation">
+  <header class="site-header sticky-top bg-white border-bottom">
+    <nav class="navbar navbar-expand navbar-light bg-white py-3" aria-label="Primary navigation">
       <div class="container">
-        <a class="navbar-brand site-brand" href="#top">Jack Mallett</a>
-        <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse justify-content-end" id="mainNav">
-          <ul class="navbar-nav gap-md-4 align-items-md-center">
-            <li class="nav-item">
-              <a class="nav-link" href="#work-experience">Work Experience</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="https://www.linkedin.com/in/jack-mallett-02b669348/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#education">Education</a>
-            </li>
-          </ul>
-        </div>
+        <a class="navbar-brand brand-wordmark fw-semibold text-dark text-decoration-none" href="#">Jack Mallett</a>
+        <ul class="navbar-nav ms-auto flex-row gap-3 gap-md-4 align-items-center">
+          <li class="nav-item">
+            <a class="nav-link px-0 text-dark" href="#work-experience">Work Experience</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link px-0 text-dark" href="https://www.linkedin.com/in/jack-mallett-02b669348/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link px-0 text-dark" href="#education">Education</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link px-0 text-dark" href="#project-document">Project</a>
+          </li>
+        </ul>
       </div>
     </nav>
   </header>
 
-  <main id="top">
-    <section class="hero-reel" aria-label="Featured sports motion reel">
-      <div class="hero-slides">
-        <div class="hero-slide is-active" data-duration="6000">
-          <div class="tenor-embed-frame">
-            <div class="tenor-gif-embed" data-postid="18984629" data-share-method="host" data-aspect-ratio="1.73913" data-width="100%">
-              <a href="https://tenor.com/view/brentford-benrahma-gif-18984629">Brentford Benrahma GIF</a>from <a href="https://tenor.com/search/brentford-gifs">Brentford GIFs</a>
-            </div>
-          </div>
+  <main>
+    <section class="hero-stage position-relative overflow-hidden bg-white" aria-label="Featured showcase">
+      <div class="gif-stage" aria-hidden="true">
+        <div class="gif-slide is-active">
+          <div class="tenor-gif-embed" data-postid="18984629" data-share-method="host" data-aspect-ratio="1.73913" data-width="100%"><a href="https://tenor.com/view/brentford-benrahma-gif-18984629">Brentford Benrahma GIF</a>from <a href="https://tenor.com/search/brentford-gifs">Brentford GIFs</a></div>
         </div>
 
-        <div class="hero-slide" data-duration="6000">
-          <div class="giphy-embed-frame">
-            <iframe src="https://giphy.com/embed/1yTeIGLfAfrqTa3mZG" width="480" height="259" class="giphy-embed" title="Alexander Ovechkin Stanley Cup GIF" allowFullScreen></iframe>
-            <p class="giphy-credit"><a href="https://giphy.com/gifs/nhl-hockey-alexander-ovechkin-2018-stanley-cup-final-1yTeIGLfAfrqTa3mZG">via GIPHY</a></p>
-          </div>
+        <div class="gif-slide">
+          <div class="tenor-gif-embed" data-postid="15440066" data-share-method="host" data-aspect-ratio="1.77778" data-width="100%"><a href="https://tenor.com/view/nationals-mlb-world-series-winning-celebrate-gif-15440066">Nationals Mlb World Series GIF</a>from <a href="https://tenor.com/search/nationals-gifs">Nationals GIFs</a></div>
         </div>
 
-        <div class="hero-slide" data-duration="6000">
-          <div class="giphy-embed-frame">
-            <iframe src="https://giphy.com/embed/l0Iy7tjNl5KHsFqLu" width="480" height="269" class="giphy-embed" title="NBA Basketball Excited GIF" allowFullScreen></iframe>
-            <p class="giphy-credit"><a href="https://giphy.com/gifs/nba-basketball-excited-l0Iy7tjNl5KHsFqLu">via GIPHY</a></p>
-          </div>
+        <div class="gif-slide">
+          <div class="tenor-gif-embed" data-postid="10919356" data-share-method="host" data-aspect-ratio="1.77778" data-width="100%"><a href="https://tenor.com/view/john-wall-wizards-stare-death-boss-gif-10919356">John Wall Wizards GIF</a>from <a href="https://tenor.com/search/john+wall-gifs">John Wall GIFs</a></div>
         </div>
 
-        <div class="hero-slide" data-duration="6000">
-          <div class="giphy-embed-frame">
-            <iframe src="https://giphy.com/embed/L2rTK36E6qVgKykBmD" width="480" height="269" class="giphy-embed" title="MLB Washington Nationals GIF" allowFullScreen></iframe>
-            <p class="giphy-credit"><a href="https://giphy.com/gifs/mlb-washington-nationals-nats-L2rTK36E6qVgKykBmD">via GIPHY</a></p>
-          </div>
+        <div class="gif-slide">
+          <div class="tenor-gif-embed" data-postid="13934244" data-share-method="host" data-aspect-ratio="1.79104" data-width="100%"><a href="https://tenor.com/view/kevin-vernal-ovi-ovechkin-proud-trophy-gif-13934244">Kevin Vernal Ovi GIF</a>from <a href="https://tenor.com/search/kevin+vernal-gifs">Kevin Vernal GIFs</a></div>
         </div>
       </div>
 
       <div class="hero-scrim" aria-hidden="true"></div>
 
-      <div class="hero-overlay">
-        <h1 class="hero-name">Jack Mallett</h1>
-        <p class="hero-sub">portfolio</p>
-      </div>
-
-      <div class="hero-controls" aria-label="Reel controls">
-        <button type="button" class="reel-dot is-active" data-slide-btn="0" aria-label="Show clip 1"></button>
-        <button type="button" class="reel-dot" data-slide-btn="1" aria-label="Show clip 2"></button>
-        <button type="button" class="reel-dot" data-slide-btn="2" aria-label="Show clip 3"></button>
-        <button type="button" class="reel-dot" data-slide-btn="3" aria-label="Show clip 4"></button>
-        <button type="button" id="reelToggleBtn" class="reel-pause-btn" aria-pressed="false">Pause</button>
+      <div class="hero-overlay text-center px-3">
+        <h1 class="eagle-lake-regular hero-name mb-1">Jack Mallett</h1>
+        <p class="hero-sublabel mb-0">portfolio</p>
       </div>
     </section>
 
-    <section class="contact-strip">
-      <div class="container text-center">
-        <p class="m-0">Arlington, VA &nbsp;|&nbsp; (571) 215-2587 &nbsp;|&nbsp; <a href="mailto:jack.leo.mallett@gmail.com">jack.leo.mallett@gmail.com</a></p>
-      </div>
-    </section>
-
-    <section id="work-experience" class="resume-section">
+    <section id="work-experience" class="py-5 border-bottom">
       <div class="container">
-        <h2 class="section-title">Work Experience</h2>
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <h2 class="section-heading mb-4">Work Experience</h2>
 
-        <article class="resume-entry">
-          <div class="entry-header">
-            <h3>Freelance</h3>
-            <span class="entry-meta">Virginia &middot; May 2026 &ndash; Present</span>
+            <article class="mb-4 pb-4 border-bottom">
+              <div class="d-flex flex-column flex-sm-row justify-content-between gap-1">
+                <h3 class="h5 mb-1">Freelance</h3>
+                <span class="text-secondary small">Virginia &bull; May 2026 &ndash; Present</span>
+              </div>
+              <ul class="mt-2 mb-0 ps-3">
+                <li>Operated graphics and organized on-field/between-innings entertainment activities to engage game-day spectators.</li>
+                <li>Coordinated post-game venue cleanup and logistical readiness for upcoming events.</li>
+              </ul>
+            </article>
+
+            <article class="mb-4 pb-4 border-bottom">
+              <div class="d-flex flex-column flex-sm-row justify-content-between gap-1">
+                <h3 class="h5 mb-1">JMU Sports Network</h3>
+                <span class="text-secondary small">Harrisonburg, VA &bull; September 2024 &ndash; December 2026</span>
+              </div>
+              <ul class="mt-2 mb-0 ps-3">
+                <li>Operated handheld and hard cameras across nine collegiate sports: football, men&rsquo;s and women&rsquo;s basketball, men&rsquo;s and women&rsquo;s soccer, baseball, softball, women&rsquo;s volleyball, women&rsquo;s lacrosse, and field hockey.</li>
+                <li>Handled rigging, cabling, and calibration of stationary hard cameras (box lenses, SMPTE fiber, tripods).</li>
+                <li>Supported live control room operations including camera shading, Ross XPression / CG graphics insertion, ENG audio mixing, break clock operation, lighting, and gripping.</li>
+                <li>Trained and mentored new crew members on equipment operation and broadcast standards.</li>
+              </ul>
+            </article>
+
+            <article class="mb-4 pb-4 border-bottom">
+              <div class="d-flex flex-column flex-sm-row justify-content-between gap-1">
+                <h3 class="h5 mb-1">Daktronics</h3>
+                <span class="text-secondary small">Harrisonburg, VA &bull; December 2024 &ndash; October 2026</span>
+              </div>
+              <ul class="mt-2 mb-0 ps-3">
+                <li>Operated graphics for Parade of Champions, managing videoboard display content, prompt graphics, and show timing.</li>
+                <li>Operated cameras for NCAA basketball, Sun Belt Football Championship, and Parade of Champions videoboard coverage.</li>
+              </ul>
+            </article>
+
+            <article>
+              <div class="d-flex flex-column flex-sm-row justify-content-between gap-1">
+                <h3 class="h5 mb-1">Sports Broadcasting Club &mdash; Vice President</h3>
+                <span class="text-secondary small">Harrisonburg, VA &bull; February 2025 &ndash; December 2026</span>
+              </div>
+              <ul class="mt-2 mb-0 ps-3">
+                <li>Organized recruitment and onboarding events for new JMU Sports Network crew members.</li>
+                <li>Planned member events focused on sports and broadcasting, designed club merchandise, and secured local advertisers for fundraising.</li>
+              </ul>
+            </article>
           </div>
-          <h4>Broadcast &amp; Game-Day Operations</h4>
-          <ul>
-            <li>Operated graphics for [add event/league here]</li>
-            <li>Organized and led on-field entertainment activities between innings, directly engaging spectators and enhancing the overall family game-day experience.</li>
-            <li>Coordinated venue cleanup and logistical preparation post-game, ensuring the facility was ready for the next event.</li>
-          </ul>
-        </article>
-
-        <article class="resume-entry">
-          <div class="entry-header">
-            <h3>JMU Sports Network</h3>
-            <span class="entry-meta">Harrisonburg, VA &middot; September 2024 &ndash; December 2026</span>
-          </div>
-          <h4>Live Broadcast Production Crew</h4>
-          <ul>
-            <li>Skilled camera operation, both handheld and hard camera, across 9 collegiate sports: football, men&rsquo;s and women&rsquo;s basketball, men&rsquo;s and women&rsquo;s soccer, baseball, softball, women&rsquo;s volleyball, women&rsquo;s lacrosse, and field hockey.</li>
-            <li>Rigging, cabling, and calibration of stationary hard cameras (box lenses, SMPTE fiber, tripods).</li>
-            <li>Live control room operations: camera shading, Ross XPression / CG graphics insertion, ENG audio mixing, break clock operation, lighting, and gripping to ensure a professional broadcast.</li>
-            <li>Trained and mentored new team members on equipment operation and broadcast standards, accelerating their onboarding and productivity.</li>
-          </ul>
-        </article>
-
-        <article class="resume-entry">
-          <div class="entry-header">
-            <h3>Daktronics</h3>
-            <span class="entry-meta">Harrisonburg, VA &middot; December 2024 &ndash; October 2026</span>
-          </div>
-          <h4>Videoboard Graphics &amp; Camera Operator</h4>
-          <ul>
-            <li>Graphics operation for Parade of Champions, managing videoboard display content, prompt graphics, and show timing.</li>
-            <li>Camera operation for NCAA basketball, Sun Belt Football Championship, and Parade of Champions for videoboard.</li>
-          </ul>
-        </article>
-
-        <h2 class="section-title mt-5">Extracurricular Activities</h2>
-
-        <article class="resume-entry">
-          <div class="entry-header">
-            <h3>Sports Broadcasting Club</h3>
-            <span class="entry-meta">Harrisonburg, VA &middot; February 2025 &ndash; December 2026</span>
-          </div>
-          <h4>Vice President</h4>
-          <ul>
-            <li>Developed and executed events to recruit and onboard new crew members for the JMU Sports Network.</li>
-            <li>Planned events designed to connect active members to expand knowledge of sports and broadcasting.</li>
-            <li>Designed merchandise for the organization and found advertisers to help raise funds.</li>
-          </ul>
-        </article>
+        </div>
       </div>
     </section>
 
-    <section id="education" class="resume-section education-section">
+    <section id="education" class="py-5 border-bottom">
       <div class="container">
-        <h2 class="section-title">Education</h2>
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <h2 class="section-heading mb-4">Education</h2>
 
-        <article class="resume-entry">
-          <div class="entry-header">
-            <h3>James Madison University</h3>
-            <span class="entry-meta">Harrisonburg, VA &middot; Expected December 2026</span>
-          </div>
-          <h4>Bachelor of Science in Media Arts and Design, Concentration in Creative Advertising</h4>
-          <ul>
-            <li>Minors: Sport Communication, British Communication &amp; Media</li>
-            <li>Achievements: Dean&rsquo;s List Fall 2024, President&rsquo;s List Summer 2025, Dean&rsquo;s List Fall 2025</li>
-          </ul>
-        </article>
+            <article class="mb-4 pb-4 border-bottom">
+              <div class="d-flex flex-column flex-sm-row justify-content-between gap-1">
+                <h3 class="h5 mb-1">James Madison University</h3>
+                <span class="text-secondary small">Harrisonburg, VA &bull; Expected December 2026</span>
+              </div>
+              <p class="mb-1">Bachelor of Science in Media Arts and Design, Concentration in Creative Advertising</p>
+              <p class="mb-1 text-secondary small">Minors: Sport Communication, British Communication &amp; Media</p>
+              <p class="mb-0 small">Honors: Dean&rsquo;s List (Fall 2024, Fall 2025), President&rsquo;s List (Summer 2025)</p>
+            </article>
 
-        <article class="resume-entry">
-          <div class="entry-header">
-            <h3>Northern Virginia Community College</h3>
-            <span class="entry-meta">Alexandria, VA &middot; December 2023</span>
+            <article>
+              <div class="d-flex flex-column flex-sm-row justify-content-between gap-1">
+                <h3 class="h5 mb-1">Northern Virginia Community College</h3>
+                <span class="text-secondary small">Alexandria, VA &bull; December 2023</span>
+              </div>
+              <p class="mb-1">Associate of Science in Business Administration</p>
+              <p class="mb-0 small">Honors: President&rsquo;s List (Spring 2023), Dean&rsquo;s List (Summer 2023, Fall 2023)</p>
+            </article>
           </div>
-          <h4>Associate of Science in Business Administration</h4>
-          <ul>
-            <li>Achievements: President&rsquo;s List Spring 2023, Dean&rsquo;s List Summer 2023, Dean&rsquo;s List Fall 2023</li>
-          </ul>
-        </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="project-document" class="py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <h2 class="section-heading mb-3">Project Document</h2>
+            <p class="mb-3">
+              <a href="./JAcardFINAL.pdf" target="_blank" rel="noopener noreferrer">Open JAcardFINAL.pdf</a>
+            </p>
+            <div class="pdf-frame-wrap border">
+              <object class="pdf-frame" data="./JAcardFINAL.pdf" type="application/pdf" aria-label="JAcardFINAL.pdf document">
+                <p class="p-3 mb-0">
+                  Unable to display PDF inline in this browser.
+                  <a href="./JAcardFINAL.pdf" target="_blank" rel="noopener noreferrer">Download or view JAcardFINAL.pdf</a>.
+                </p>
+              </object>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
-      <p class="m-0">&copy; 2026 Jack Mallett</p>
-      <a href="https://www.linkedin.com/in/jack-mallett-02b669348/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  <footer class="py-4 border-top bg-white">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small text-secondary">
+      <span>Jack Mallett</span>
+      <div class="d-flex gap-3">
+        <a class="text-secondary text-decoration-none" href="https://www.linkedin.com/in/jack-mallett-02b669348/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="text-secondary text-decoration-none" href="./JAcardFINAL.pdf" target="_blank" rel="noopener noreferrer">JAcardFINAL.pdf</a>
+      </div>
     </div>
   </footer>
 
   <script async src="https://tenor.com/embed.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
   <script>
     (function () {
-      const slides = Array.from(document.querySelectorAll(".hero-slide"));
-      const dots = Array.from(document.querySelectorAll("[data-slide-btn]"));
-      const toggleBtn = document.getElementById("reelToggleBtn");
-      if (!slides.length) return;
+      const slides = Array.from(document.querySelectorAll(".gif-slide"));
+      if (slides.length <= 1) return;
 
-      let current = 0;
-      let paused = false;
-      let timer = null;
+      let currentIndex = 0;
+      const intervalMs = 4200;
 
-      function showSlide(index) {
-        current = ((index % slides.length) + slides.length) % slides.length;
-        slides.forEach((slide, i) => slide.classList.toggle("is-active", i === current));
-        dots.forEach((dot, i) => dot.classList.toggle("is-active", i === current));
-        schedule();
-      }
-
-      function schedule() {
-        if (timer) window.clearTimeout(timer);
-        if (paused) return;
-        const duration = Number(slides[current].getAttribute("data-duration")) || 6000;
-        timer = window.setTimeout(() => showSlide(current + 1), duration);
-      }
-
-      dots.forEach((dot) => {
-        dot.addEventListener("click", () => {
-          showSlide(Number(dot.getAttribute("data-slide-btn")));
-        });
-      });
-
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", () => {
-          paused = !paused;
-          toggleBtn.textContent = paused ? "Play" : "Pause";
-          toggleBtn.setAttribute("aria-pressed", String(paused));
-          if (paused && timer) {
-            window.clearTimeout(timer);
-            timer = null;
-          } else {
-            schedule();
-          }
-        });
-      }
-
-      schedule();
+      setInterval(function () {
+        slides[currentIndex].classList.remove("is-active");
+        currentIndex = (currentIndex + 1) % slides.length;
+        slides[currentIndex].classList.add("is-active");
+      }, intervalMs);
     })();
   </script>
 </body>
