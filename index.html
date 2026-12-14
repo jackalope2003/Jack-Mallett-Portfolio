@@ -7,252 +7,239 @@
 
   <!--
     AI Use Disclosure:
-    Parts of the layout markup, styling, and interactive script structure for this project
+    Parts of the layout markup, styling, and carousel script for this project
     were developed with assistance from AI tools and reviewed/edited by Jack Mallett.
   -->
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80" tabindex="0">
+<body>
 
-  <nav id="mainNav" class="navbar navbar-expand-md fixed-top site-nav" aria-label="Primary navigation">
-    <div class="container d-flex flex-nowrap align-items-center justify-content-between">
-      <a class="navbar-brand site-brand" href="#top">Jack Mallett</a>
-      <button class="navbar-toggler ms-auto flex-shrink-0" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks" aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse justify-content-end" id="navLinks">
-        <ul class="navbar-nav gap-md-3">
-          <li class="nav-item">
-            <a class="nav-link" href="#reel">Reel</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#resume">Resume</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          </li>
-        </ul>
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-md site-nav" aria-label="Primary navigation">
+      <div class="container">
+        <a class="navbar-brand site-brand" href="#top">Jack Mallett</a>
+        <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+          <ul class="navbar-nav gap-md-4 align-items-md-center">
+            <li class="nav-item">
+              <a class="nav-link" href="#work-experience">Work Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://www.linkedin.com/in/jack-mallett-02b669348/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#education">Education</a>
+            </li>
+          </ul>
+        </div>
       </div>
-    </div>
-  </nav>
-
-  <header id="top" class="hero-section">
-    <div class="container hero-content">
-      <h1 class="hero-title">Jack Mallett</h1>
-      <p class="hero-subtitle">Media Arts &amp; Design • Broadcast &amp; Creative Advertising</p>
-    </div>
+    </nav>
   </header>
 
-  <main>
-    <section id="reel" class="reel-section py-5">
-      <div class="container">
-        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
-          <h2 class="section-heading m-0">Motion Reel</h2>
-          <button id="reelToggleBtn" class="btn btn-sm btn-outline-light reel-toggle-btn" type="button" aria-pressed="false">Pause</button>
-        </div>
-
-        <div class="reel-stage" aria-label="10-clip motion reel">
-          <div class="reel-slide is-active" data-clip-slide="0" data-duration="13000">
-            <div class="reel-embed-wrap">
-              <iframe src="https://giphy.com/embed/example-benrahma" title="Clip 1" allowFullScreen></iframe>
-            </div>
-          </div>
-
-          <div class="reel-slide" data-clip-slide="1" data-duration="7000">
-            <div class="reel-embed-wrap">
-              <iframe src="https://giphy.com/embed/1yTeIGLfAfrqTa3mZG" title="Clip 2" allowFullScreen></iframe>
-            </div>
-          </div>
-
-          <div class="reel-slide" data-clip-slide="2" data-duration="7000">
-            <div class="reel-embed-wrap">
-              <iframe src="https://giphy.com/embed/example-clip-3" title="Clip 3" allowFullScreen></iframe>
-            </div>
-          </div>
-
-          <div class="reel-slide" data-clip-slide="3" data-duration="7000">
-            <div class="reel-embed-wrap">
-              <iframe src="https://giphy.com/embed/example-clip-4" title="Clip 4" allowFullScreen></iframe>
-            </div>
-          </div>
-
-          <div class="reel-slide" data-clip-slide="4" data-duration="7000">
-            <div class="reel-embed-wrap">
-              <iframe src="https://giphy.com/embed/example-clip-5" title="Clip 5" allowFullScreen></iframe>
-            </div>
-          </div>
-
-          <div class="reel-slide" data-clip-slide="5" data-duration="7000">
-            <div class="reel-embed-wrap">
-              <iframe src="https://giphy.com/embed/example-clip-6" title="Clip 6" allowFullScreen></iframe>
-            </div>
-          </div>
-
-          <div class="reel-slide" data-clip-slide="6" data-duration="7000">
-            <div class="reel-embed-wrap">
-              <iframe src="https://giphy.com/embed/example-clip-7" title="Clip 7" allowFullScreen></iframe>
-            </div>
-          </div>
-
-          <div class="reel-slide" data-clip-slide="7" data-duration="7000">
-            <div class="reel-embed-wrap">
-              <iframe src="https://giphy.com/embed/example-clip-8" title="Clip 8" allowFullScreen></iframe>
-            </div>
-          </div>
-
-          <div class="reel-slide" data-clip-slide="8" data-duration="7000">
-            <div class="reel-embed-wrap">
-              <iframe src="https://giphy.com/embed/example-clip-9" title="Clip 9" allowFullScreen></iframe>
-            </div>
-          </div>
-
-          <div class="reel-slide" data-clip-slide="9" data-duration="7000">
-            <div class="reel-embed-wrap">
-              <iframe src="https://giphy.com/embed/example-clip-10" title="Clip 10" allowFullScreen></iframe>
+  <main id="top">
+    <section class="hero-reel" aria-label="Featured sports motion reel">
+      <div class="hero-slides">
+        <div class="hero-slide is-active" data-duration="6000">
+          <div class="tenor-embed-frame">
+            <div class="tenor-gif-embed" data-postid="18984629" data-share-method="host" data-aspect-ratio="1.73913" data-width="100%">
+              <a href="https://tenor.com/view/brentford-benrahma-gif-18984629">Brentford Benrahma GIF</a>from <a href="https://tenor.com/search/brentford-gifs">Brentford GIFs</a>
             </div>
           </div>
         </div>
 
-        <div class="reel-dots mt-3" role="tablist" aria-label="Select reel clip">
-          <button type="button" class="reel-dot is-active" data-dot-index="0" aria-label="Go to clip 1"></button>
-          <button type="button" class="reel-dot" data-dot-index="1" aria-label="Go to clip 2"></button>
-          <button type="button" class="reel-dot" data-dot-index="2" aria-label="Go to clip 3"></button>
-          <button type="button" class="reel-dot" data-dot-index="3" aria-label="Go to clip 4"></button>
-          <button type="button" class="reel-dot" data-dot-index="4" aria-label="Go to clip 5"></button>
-          <button type="button" class="reel-dot" data-dot-index="5" aria-label="Go to clip 6"></button>
-          <button type="button" class="reel-dot" data-dot-index="6" aria-label="Go to clip 7"></button>
-          <button type="button" class="reel-dot" data-dot-index="7" aria-label="Go to clip 8"></button>
-          <button type="button" class="reel-dot" data-dot-index="8" aria-label="Go to clip 9"></button>
-          <button type="button" class="reel-dot" data-dot-index="9" aria-label="Go to clip 10"></button>
+        <div class="hero-slide" data-duration="6000">
+          <div class="giphy-embed-frame">
+            <iframe src="https://giphy.com/embed/1yTeIGLfAfrqTa3mZG" width="480" height="259" class="giphy-embed" title="Alexander Ovechkin Stanley Cup GIF" allowFullScreen></iframe>
+            <p class="giphy-credit"><a href="https://giphy.com/gifs/nhl-hockey-alexander-ovechkin-2018-stanley-cup-final-1yTeIGLfAfrqTa3mZG">via GIPHY</a></p>
+          </div>
         </div>
+
+        <div class="hero-slide" data-duration="6000">
+          <div class="giphy-embed-frame">
+            <iframe src="https://giphy.com/embed/l0Iy7tjNl5KHsFqLu" width="480" height="269" class="giphy-embed" title="NBA Basketball Excited GIF" allowFullScreen></iframe>
+            <p class="giphy-credit"><a href="https://giphy.com/gifs/nba-basketball-excited-l0Iy7tjNl5KHsFqLu">via GIPHY</a></p>
+          </div>
+        </div>
+
+        <div class="hero-slide" data-duration="6000">
+          <div class="giphy-embed-frame">
+            <iframe src="https://giphy.com/embed/L2rTK36E6qVgKykBmD" width="480" height="269" class="giphy-embed" title="MLB Washington Nationals GIF" allowFullScreen></iframe>
+            <p class="giphy-credit"><a href="https://giphy.com/gifs/mlb-washington-nationals-nats-L2rTK36E6qVgKykBmD">via GIPHY</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="hero-overlay">
+        <h1 class="hero-name">Jack Mallett</h1>
+        <p class="hero-sub">portfolio</p>
+      </div>
+
+      <div class="hero-controls" aria-label="Reel controls">
+        <button type="button" class="reel-dot is-active" data-slide-btn="0" aria-label="Show clip 1"></button>
+        <button type="button" class="reel-dot" data-slide-btn="1" aria-label="Show clip 2"></button>
+        <button type="button" class="reel-dot" data-slide-btn="2" aria-label="Show clip 3"></button>
+        <button type="button" class="reel-dot" data-slide-btn="3" aria-label="Show clip 4"></button>
+        <button type="button" id="reelToggleBtn" class="reel-pause-btn" aria-pressed="false">Pause</button>
       </div>
     </section>
 
-    <section id="resume" class="resume-section py-5">
+    <section class="contact-strip">
+      <div class="container text-center">
+        <p class="m-0">Arlington, VA &nbsp;|&nbsp; (571) 215-2587 &nbsp;|&nbsp; <a href="mailto:jack.leo.mallett@gmail.com">jack.leo.mallett@gmail.com</a></p>
+      </div>
+    </section>
+
+    <section id="work-experience" class="resume-section">
       <div class="container">
-        <h2 class="section-heading mb-4">Resume</h2>
+        <h2 class="section-title">Work Experience</h2>
 
-        <div class="row g-4">
-          <div class="col-md-6">
-            <h3 class="resume-group-title">Experience</h3>
-
-            <article class="resume-item">
-              <h4>Production Crew Assistant — JMU Sports Network</h4>
-              <p class="resume-meta">Harrisonburg, VA</p>
-              <p>Support live ESPN+ sports broadcasts across camera operation, robocam, break clock, graphics insertion, camera shading, and audio mixing.</p>
-            </article>
-
-            <article class="resume-item">
-              <h4>Utility II — Freelance Broadcast Crews</h4>
-              <p class="resume-meta">Collegiate Athletics Broadcasts</p>
-              <p>Assist live television production crews on collegiate game days with cabling, field setup, and technical support.</p>
-            </article>
-
-            <article class="resume-item">
-              <h4>Advertising Director — AVNTE Magazine</h4>
-              <p class="resume-meta">James Madison University</p>
-              <p>Coordinate sponsor outreach and advertising partnerships with local businesses to support student publication printing.</p>
-            </article>
+        <article class="resume-entry">
+          <div class="entry-header">
+            <h3>Freelance</h3>
+            <span class="entry-meta">Virginia &middot; May 2026 &ndash; Present</span>
           </div>
+          <h4>Broadcast &amp; Game-Day Operations</h4>
+          <ul>
+            <li>Operated graphics for [add event/league here]</li>
+            <li>Organized and led on-field entertainment activities between innings, directly engaging spectators and enhancing the overall family game-day experience.</li>
+            <li>Coordinated venue cleanup and logistical preparation post-game, ensuring the facility was ready for the next event.</li>
+          </ul>
+        </article>
 
-          <div class="col-md-6">
-            <h3 class="resume-group-title">Education &amp; Leadership</h3>
-
-            <article class="resume-item">
-              <h4>B.S. in Media Arts and Design — James Madison University</h4>
-              <p class="resume-meta">Creative Advertising Concentration</p>
-              <p>Minors in Sport Communication and British Communication &amp; Media.</p>
-            </article>
-
-            <article class="resume-item">
-              <h4>Vice President — JMU Sports Broadcasting &amp; Creative Video Club</h4>
-              <p class="resume-meta">Harrisonburg, VA</p>
-              <p>Help organize workshops, portfolio reviews, networking sessions, and member recruitment.</p>
-            </article>
-
-            <article class="resume-item">
-              <h4>A.S. in Business Administration — Northern Virginia Community College</h4>
-              <p class="resume-meta">Completed December 2023</p>
-              <p>Foundational coursework in business operations, communication, and organization.</p>
-            </article>
+        <article class="resume-entry">
+          <div class="entry-header">
+            <h3>JMU Sports Network</h3>
+            <span class="entry-meta">Harrisonburg, VA &middot; September 2024 &ndash; December 2026</span>
           </div>
-        </div>
+          <h4>Live Broadcast Production Crew</h4>
+          <ul>
+            <li>Skilled camera operation, both handheld and hard camera, across 9 collegiate sports: football, men&rsquo;s and women&rsquo;s basketball, men&rsquo;s and women&rsquo;s soccer, baseball, softball, women&rsquo;s volleyball, women&rsquo;s lacrosse, and field hockey.</li>
+            <li>Rigging, cabling, and calibration of stationary hard cameras (box lenses, SMPTE fiber, tripods).</li>
+            <li>Live control room operations: camera shading, Ross XPression / CG graphics insertion, ENG audio mixing, break clock operation, lighting, and gripping to ensure a professional broadcast.</li>
+            <li>Trained and mentored new team members on equipment operation and broadcast standards, accelerating their onboarding and productivity.</li>
+          </ul>
+        </article>
+
+        <article class="resume-entry">
+          <div class="entry-header">
+            <h3>Daktronics</h3>
+            <span class="entry-meta">Harrisonburg, VA &middot; December 2024 &ndash; October 2026</span>
+          </div>
+          <h4>Videoboard Graphics &amp; Camera Operator</h4>
+          <ul>
+            <li>Graphics operation for Parade of Champions, managing videoboard display content, prompt graphics, and show timing.</li>
+            <li>Camera operation for NCAA basketball, Sun Belt Football Championship, and Parade of Champions for videoboard.</li>
+          </ul>
+        </article>
+
+        <h2 class="section-title mt-5">Extracurricular Activities</h2>
+
+        <article class="resume-entry">
+          <div class="entry-header">
+            <h3>Sports Broadcasting Club</h3>
+            <span class="entry-meta">Harrisonburg, VA &middot; February 2025 &ndash; December 2026</span>
+          </div>
+          <h4>Vice President</h4>
+          <ul>
+            <li>Developed and executed events to recruit and onboard new crew members for the JMU Sports Network.</li>
+            <li>Planned events designed to connect active members to expand knowledge of sports and broadcasting.</li>
+            <li>Designed merchandise for the organization and found advertisers to help raise funds.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="resume-section education-section">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+
+        <article class="resume-entry">
+          <div class="entry-header">
+            <h3>James Madison University</h3>
+            <span class="entry-meta">Harrisonburg, VA &middot; Expected December 2026</span>
+          </div>
+          <h4>Bachelor of Science in Media Arts and Design, Concentration in Creative Advertising</h4>
+          <ul>
+            <li>Minors: Sport Communication, British Communication &amp; Media</li>
+            <li>Achievements: Dean&rsquo;s List Fall 2024, President&rsquo;s List Summer 2025, Dean&rsquo;s List Fall 2025</li>
+          </ul>
+        </article>
+
+        <article class="resume-entry">
+          <div class="entry-header">
+            <h3>Northern Virginia Community College</h3>
+            <span class="entry-meta">Alexandria, VA &middot; December 2023</span>
+          </div>
+          <h4>Associate of Science in Business Administration</h4>
+          <ul>
+            <li>Achievements: President&rsquo;s List Spring 2023, Dean&rsquo;s List Summer 2023, Dean&rsquo;s List Fall 2023</li>
+          </ul>
+        </article>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer py-4">
-    <div class="container d-flex flex-wrap align-items-center justify-content-between gap-2">
-      <p class="m-0">Jack Mallett</p>
-      <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  <footer class="site-footer">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <p class="m-0">&copy; 2026 Jack Mallett</p>
+      <a href="https://www.linkedin.com/in/jack-mallett-02b669348/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     </div>
   </footer>
 
+  <script async src="https://tenor.com/embed.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
   <script>
     (function () {
-      const slides = Array.from(document.querySelectorAll("[data-clip-slide]"));
-      const dots = Array.from(document.querySelectorAll("[data-dot-index]"));
+      const slides = Array.from(document.querySelectorAll(".hero-slide"));
+      const dots = Array.from(document.querySelectorAll("[data-slide-btn]"));
       const toggleBtn = document.getElementById("reelToggleBtn");
       if (!slides.length) return;
 
-      let currentIndex = 0;
-      let isPaused = false;
-      let timerId = null;
-
-      function clearTimer() {
-        if (timerId !== null) {
-          window.clearTimeout(timerId);
-          timerId = null;
-        }
-      }
+      let current = 0;
+      let paused = false;
+      let timer = null;
 
       function showSlide(index) {
-        currentIndex = ((index % slides.length) + slides.length) % slides.length;
-        slides.forEach(function (slide, idx) {
-          slide.classList.toggle("is-active", idx === currentIndex);
-        });
-        dots.forEach(function (dot, idx) {
-          dot.classList.toggle("is-active", idx === currentIndex);
-        });
-        scheduleNext();
+        current = ((index % slides.length) + slides.length) % slides.length;
+        slides.forEach((slide, i) => slide.classList.toggle("is-active", i === current));
+        dots.forEach((dot, i) => dot.classList.toggle("is-active", i === current));
+        schedule();
       }
 
-      function scheduleNext() {
-        clearTimer();
-        if (isPaused) return;
-        const rawDuration = Number(slides[currentIndex].getAttribute("data-duration"));
-        const duration = Number.isFinite(rawDuration) && rawDuration > 0 ? rawDuration : 7000;
-        timerId = window.setTimeout(function () {
-          showSlide(currentIndex + 1);
-        }, duration);
+      function schedule() {
+        if (timer) window.clearTimeout(timer);
+        if (paused) return;
+        const duration = Number(slides[current].getAttribute("data-duration")) || 6000;
+        timer = window.setTimeout(() => showSlide(current + 1), duration);
       }
 
-      dots.forEach(function (dot) {
-        dot.addEventListener("click", function () {
-          const targetIdx = Number(dot.getAttribute("data-dot-index"));
-          if (!Number.isNaN(targetIdx)) {
-            showSlide(targetIdx);
-          }
+      dots.forEach((dot) => {
+        dot.addEventListener("click", () => {
+          showSlide(Number(dot.getAttribute("data-slide-btn")));
         });
       });
 
       if (toggleBtn) {
-        toggleBtn.addEventListener("click", function () {
-          isPaused = !isPaused;
-          toggleBtn.textContent = isPaused ? "Play" : "Pause";
-          toggleBtn.setAttribute("aria-pressed", String(isPaused));
-          if (isPaused) {
-            clearTimer();
+        toggleBtn.addEventListener("click", () => {
+          paused = !paused;
+          toggleBtn.textContent = paused ? "Play" : "Pause";
+          toggleBtn.setAttribute("aria-pressed", String(paused));
+          if (paused && timer) {
+            window.clearTimeout(timer);
+            timer = null;
           } else {
-            scheduleNext();
+            schedule();
           }
         });
       }
 
-      scheduleNext();
+      schedule();
     })();
   </script>
 </body>
